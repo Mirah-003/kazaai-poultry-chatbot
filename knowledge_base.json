@@ -1,0 +1,1157 @@
+[
+    {
+        "id": "newcastle",
+        "names": {
+            "en": "Newcastle Disease",
+            "ha": "Cutar Newcastle",
+            "yo": "\u00c0r\u00f9n Newcastle",
+            "ig": "\u1eccr\u1ecba Newcastle",
+            "pcm": "Newcastle Disease",
+            "sw": "Kideri (Mdondo)"
+        },
+        "severity": "CRITICAL",
+        "context": "neurological_respiratory",
+        "symptoms": {
+            "en": [
+                "gasping",
+                "twisted neck",
+                "green diarrhea",
+                "sudden death",
+                "loss of appetite",
+                "drooping wings",
+                "coughing",
+                "nervous signs"
+            ],
+            "ha": [
+                "haki",
+                "karkacewar wuya",
+                "zawo mai kore",
+                "mutuwar kwatsam",
+                "rashin cin abinci",
+                "fukafukan da suka fadi",
+                "tari",
+                "alamun jijiya"
+            ],
+            "yo": [
+                "m\u00edm\u00ed l\u00edle",
+                "\u1ecdr\u00f9n y\u00edy\u00edpo",
+                "\u00ecgb\u1eb9\u0301 \u00e0w\u1ecd\u0300 ew\u00e9",
+                "ik\u00fa \u00f2jij\u00ec",
+                "\u00e0\u00ecf\u1eb9\u0301 o\u00fanj\u1eb9",
+                "\u00ecy\u1eb9\u0301 r\u00edr\u1eb9l\u1eb9\u0300",
+                "ik\u1ecd\u0301",
+                "\u00e0m\u00ec \u00ec\u1e63an"
+            ],
+            "ig": [
+                "iku ume",
+                "olu gbag\u1ecdr\u1ecd agbag\u1ecd",
+                "af\u1ecd \u1ecds\u1ecbsa akw\u1ee5kw\u1ecd nd\u1ee5",
+                "\u1ecdnw\u1ee5 mberede",
+                "enwegh\u1ecb ag\u1ee5\u1ee5",
+                "nku dara ada",
+                "\u1ee5kwara",
+                "ihe \u1ecbr\u1ecbba ama akwara"
+            ],
+            "pcm": [
+                "breathing hard",
+                "neck twist",
+                "green shit",
+                "sudden death",
+                "no appetite",
+                "wings drop",
+                "cough",
+                "nervous signs"
+            ],
+            "sw": [
+                "kupumua kwa shida",
+                "shingo kupinda",
+                "kuhara kijani",
+                "kifo cha ghafla"
+            ]
+        },
+        "advice": {
+            "en": "VACCINATE at Day 1 (eye drop) and Week 3-4 (LaSota in water). Isolate sick birds IMMEDIATELY. Call a veterinarian TODAY.",
+            "ha": "YI RIGAKAFI a Rana 1 (a ido) da Mako 3-4 (LaSota a ruwa). Ware tsuntsaye marasa lafiya YANZU. Kira likitan dabbobi YAU.",
+            "yo": "\u1e62e AJESARA n\u00ed \u1eccj\u1ecd\u0301 k\u00ec\u00edn\u00ed (oj\u00fa) \u00e0ti \u1ecc\u0300s\u1eb9\u0300 k\u1eb9ta si k\u1eb9rin (LaSota n\u00edn\u00fa omi). Ya \u00e0w\u1ecdn ad\u00ec\u1eb9 al\u00e1\u00ecs\u00e0n s\u1ecd\u0301t\u1ecd\u0300 B\u00c1Y\u00cc\u00cd. Pe d\u00f3k\u00edt\u00e0 \u1eb9ran L\u00d3N\u00cc\u00cd.",
+            "ig": "GBAA \u1eccGW\u1ee4 MGBOCHI n'\u1ee4b\u1ecdch\u1ecb 1 (anya) na Izu\u1ee5ka 3-4 (LaSota na mmiri). Kewap\u1ee5 \u1ecdk\u1ee5k\u1ecd na-ar\u1ecba \u1ecdr\u1ecba UGBUA. Kp\u1ecd\u1ecd dibia an\u1ee5man\u1ee5 TAA.",
+            "pcm": "VACCINATE for Day 1 (eye drop) and Week 3-4 (LaSota inside water). Separate sick birds NOW NOW. Call vet doctor TODAY.",
+            "sw": "CHANJA siku ya 1."
+        },
+        "escalation_words": [
+            "gasping",
+            "haki",
+            "twisted neck",
+            "karkacewar wuya",
+            "green diarrhea",
+            "zawo mai kore",
+            "sudden death",
+            "mutuwar kwatsam",
+            "nervous",
+            "jijiya",
+            "iku ume",
+            "olu gbag\u1ecdr\u1ecd",
+            "\u1ecdnw\u1ee5 mberede",
+            "coughing",
+            "tari"
+        ]
+    },
+    {
+        "id": "avian_influenza",
+        "names": {
+            "en": "Avian Influenza (Bird Flu)",
+            "ha": "Murar Tsuntsaye (Bird Flu)",
+            "yo": "\u00c0r\u00f9n \u00c0f\u00f2\u00ecm\u1ecd\u0300 (Bird Flu)",
+            "ig": "\u1eccr\u1ecba Nn\u1ee5n\u1ee5 (Bird Flu)",
+            "pcm": "Bird Flu",
+            "sw": "Mafua ya Ndege"
+        },
+        "severity": "CRITICAL",
+        "context": "respiratory_systemic",
+        "symptoms": {
+            "en": [
+                "sudden death without signs",
+                "swollen head",
+                "blue comb/wattles",
+                "blood-tinged discharge",
+                "severe depression",
+                "drop in egg production"
+            ],
+            "ha": [
+                "mutuwar kwatsam ba tare da alamomi ba",
+                "kumburin kai",
+                "tsefe/ gemu mai shu\u0257i",
+                "majina mai \u0257auke da jini",
+                "ba\u0199in ciki mai tsanani",
+                "raguwar \u0199wai"
+            ],
+            "yo": [
+                "ik\u00fa \u00f2jij\u00ec l\u00e1\u00ecs\u00ed \u00e0m\u00ec",
+                "w\u00edw\u00fa or\u00ed",
+                "\u00e0w\u1ecd\u0300 b\u00fal\u00fa\u00f9",
+                "\u00ecm\u00fa t\u00f3 n\u00ed \u1eb9\u0300j\u1eb9\u0300",
+                "\u00ecb\u00e0n\u00faj\u1eb9\u0301 gidi",
+                "\u00ecd\u00ednk\u00f9 \u1eb9yin"
+            ],
+            "ig": [
+                "\u1ecdnw\u1ee5 mberede na-enwegh\u1ecb ihe \u1ecbr\u1ecbba ama",
+                "isi f\u1ee5r\u1ee5 akp\u1ee5",
+                "mbo na-acha an\u1ee5n\u1ee5 an\u1ee5n\u1ee5",
+                "\u1ecdbara na-esi n'imi ap\u1ee5ta",
+                "oke \u1ecbda mb\u00e0",
+                "mbelata \u1ecbt\u1ecd akwa"
+            ],
+            "pcm": [
+                "sudden death without signs",
+                "head swell",
+                "blue comb",
+                "blood from nose",
+                "serious depression",
+                "egg production drop"
+            ],
+            "sw": [
+                "kifo cha ghafla",
+                "kichwa kuvimba"
+            ]
+        },
+        "advice": {
+            "en": "⚠️ CALL A VET IMMEDIATELY. Do not touch sick or dead birds. Strict biosecurity. Call a veterinarian today.",
+            "ha": "⚠️ KIRA LIKITAN DABBOBI YANZU. Kada ka taba tsuntsaye marasa lafiya ko matattu. Tsauraran matakan tsaro. Kira likitan dabbobi cikin gaggawa.",
+            "yo": "⚠️ PE DÓKÍTÀ ẸRAN BÁYÌÍ. Má ṣe fọwọ́ kan ẹyẹ aláìsàn tàbí òkú. Ìṣọ́ra tó lágbára. Pe dókítà ẹran ní kíákíá.",
+            "ig": "⚠️ KPỌỌ DIBIA ANỤMANỤ UGBUA. Emetụla nnụnụ na-arịa ọrịa ma ọ bụ nwụrụ anwụ aka. Nchekwa siri ike. Kpọọ dibia anụmanụ ozugbo.",
+            "pcm": "⚠️ CALL VET DOCTOR NOW NOW. No touch sick or dead birds. Tight biosecurity. Call vet doctor immediate.",
+            "sw": "TOA TAARIFA KWA MAMLAKA."
+        },
+        "escalation_words": [
+            "sudden death",
+            "mutuwar kwatsam",
+            "blood",
+            "jini",
+            "blue comb",
+            "swollen head",
+            "kumburin kai",
+            "head swell",
+            "bird flu"
+        ]
+    },
+    {
+        "id": "coccidiosis",
+        "names": {
+            "en": "Coccidiosis",
+            "ha": "Coccidiosis",
+            "yo": "\u00c0r\u00f9n Coccidiosis",
+            "ig": "\u1eccr\u1ecba Coccidiosis",
+            "pcm": "Coccidiosis",
+            "sw": "Coccidiosis"
+        },
+        "severity": "HIGH",
+        "context": "enteric_digestive",
+        "symptoms": {
+            "en": [
+                "bloody droppings",
+                "weakness",
+                "pale comb",
+                "reduced feed intake",
+                "huddling",
+                "weight loss",
+                "ruffled feathers"
+            ],
+            "ha": [
+                "zawo mai jini",
+                "rauni",
+                "kodan tsefe",
+                "rage cin abinci",
+                "taruwa",
+                "rasa nauyi",
+                "fuka-fukan da suka rude"
+            ],
+            "yo": [
+                "\u00ecgb\u1eb9\u0301 \u1eb9l\u1eb9j\u1eb9",
+                "\u00e0\u00eclera",
+                "\u00e0w\u1ecd\u0300 funfun",
+                "d\u00edd\u00edn o\u00fanj\u1eb9 k\u00f9",
+                "k\u00edk\u00f3ra j\u1ecd",
+                "p\u00edp\u00e0d\u00e1n\u00f9 \u00ecw\u1ecd\u0300n",
+                "\u00ecy\u1eb9\u0301 t\u00f3 d\u00e0r\u00fa"
+            ],
+            "ig": [
+                "ns\u1ecb \u1ecdbara",
+                "ad\u1ecbgh\u1ecb ike",
+                "mbo icha",
+                "mbelata iri nri",
+                "\u1ecbgbak\u1ecdta",
+                "ifelata ibu",
+                "\u00e1b\u1ee5b\u00e0 akpaghas\u1ecb"
+            ],
+            "pcm": [
+                "bloody shit",
+                "weak body",
+                "pale comb",
+                "no dey chop well",
+                "dem gather together",
+                "weight loss",
+                "feathers scatter"
+            ],
+            "sw": [
+                "bloody droppings",
+                "weakness",
+                "pale comb",
+                "reduced feed intake",
+                "huddling",
+                "weight loss",
+                "ruffled feathers"
+            ]
+        },
+        "advice": {
+            "en": "Buy AMPROLIUM from vet shop. Give 1g/2L water for 5-7 days. Keep litter dry. Use anticoccidial in feed for prevention.",
+            "ha": "Sayi AMPROLIUM daga shagon likitan dabbobi. Ba gram 1/lita 2 na ruwa tsawon kwanaki 5-7. Kiyaye kwanciya bushe. Yi amfani da anticoccidial a abinci don rigakafi.",
+            "yo": "Ra AMPROLIUM l\u00e1ti il\u00e9 \u00ectaj\u00e0 o\u00f2g\u00f9n. F\u00fan gram 1/l\u00edt\u00e0 omi 2 f\u00fan \u1ecdj\u1ecd\u0301 5-7. Pa ib\u00f9s\u00f9n gb\u1eb9. Lo anticoccidial n\u00edn\u00fa o\u00fanj\u1eb9 f\u00fan \u00ecd\u00e8n\u00e0.",
+            "ig": "Z\u1ee5ta AMPROLIUM n'\u1ee5l\u1ecd ah\u1ecba \u1ecdgw\u1ee5. Nye gram 1/lita mmiri 2 maka \u1ee5b\u1ecdch\u1ecb 5-7. Debe ihe mkpofu ak\u1ecdr\u1ecd. Jiri anticoccidial na nri maka mgbochi.",
+            "pcm": "Buy AMPROLIUM from vet shop. Give 1g/2L water for 5-7 days. Keep floor dry. Use anticoccidial in feed to prevent.",
+            "sw": "Buy AMPROLIUM from vet shop. Give 1g/2L water for 5-7 days. Keep litter dry. Use anticoccidial in feed for prevention."
+        },
+        "escalation_words": [
+            "bloody droppings",
+            "zawo mai jini",
+            "bloody shit",
+            "jini",
+            "\u1ecdbara",
+            "weight loss",
+            "rasa nauyi"
+        ]
+    },
+    {
+        "id": "gumboro",
+        "names": {
+            "en": "Gumboro Disease (IBD)",
+            "ha": "Cutar Gumboro",
+            "yo": "\u00c0r\u00f9n Gumboro",
+            "ig": "\u1eccr\u1ecba Gumboro",
+            "pcm": "Gumboro",
+            "sw": "Gumboro Disease (IBD)"
+        },
+        "severity": "HIGH",
+        "symptoms": {
+            "en": [
+                "white watery diarrhea",
+                "depression",
+                "ruffled feathers",
+                "dehydration",
+                "vent pecking",
+                "sudden drop in appetite"
+            ],
+            "ha": [
+                "zawo mai ruwa farin",
+                "ba\u0199in ciki",
+                "fuka-fukan da suka rude",
+                "rashin ruwa",
+                "tsuntsu tsuntsu",
+                "raguwar cin abinci kwatsam"
+            ],
+            "yo": [
+                "\u00ecgb\u1eb9\u0301 omi funfun",
+                "\u00ecb\u00e0n\u00faj\u1eb9\u0301",
+                "\u00ecy\u1eb9\u0301 t\u00f3 d\u00e0r\u00fa",
+                "\u00e0\u00ecn\u00ed omi ara",
+                "j\u00edj\u1eb9 \u1eb9\u0300y\u00ecn",
+                "\u00e0\u00ecf\u1eb9\u0301 o\u00fanj\u1eb9 l\u00f3jij\u00ec"
+            ],
+            "ig": [
+                "ns\u1ecb \u1ecdcha mmiri mmiri",
+                "\u1ecbda mb\u00e0",
+                "\u00e1b\u1ee5b\u00e0 akpaghas\u1ecb",
+                "akp\u1ecdnw\u1ee5 mmiri",
+                "\u1ecbt\u1ee5 n'imi",
+                "mbelata ag\u1ee5\u1ee5 na mberede"
+            ],
+            "pcm": [
+                "white watery shit",
+                "depression",
+                "feathers scatter",
+                "body dry",
+                "dem dey peck back",
+                "appetite drop suddenly"
+            ],
+            "sw": [
+                "white watery diarrhea",
+                "depression",
+                "ruffled feathers",
+                "dehydration",
+                "vent pecking",
+                "sudden drop in appetite"
+            ]
+        },
+        "advice": {
+            "en": "VACCINATE chicks at Day 14-21 with intermediate strain. Isolate sick birds. Support with electrolytes in water. There is no cure; prevent by strict biosecurity.",
+            "ha": "YI RIGAKAFIN tsuntsaye a rana 14-21 da sinadarin tsaka-tsaki. Ware marasa lafiya. Ba su ruwa mai wutan lantarki. Babu magani; rigakafi ta hanyar tsauraran matakan tsaro.",
+            "yo": "\u1e62e \u00c0J\u1eb8S\u00c1RA f\u00fan \u00e0w\u1ecdn \u1ecdm\u1ecd ad\u00ec\u1eb9 n\u00ed \u1ecdj\u1ecd\u0301 14-21 p\u1eb9\u0300l\u00fa ir\u00fa agb\u00e8gb\u00e8. Ya \u00e0w\u1ecdn al\u00e1\u00ecs\u00e0n s\u1ecd\u0301t\u1ecd\u0300. F\u00fan w\u1ecdn n\u00ed omi am\u00f3\u0323n\u00e0. K\u00f2 s\u00ed \u00ecw\u00f2s\u00e0n; d\u00e8n\u00e0 p\u1eb9\u0300l\u00fa \u00ec\u1e63\u1ecd\u0301ra t\u00f3 l\u00e1gb\u00e1ra.",
+            "ig": "GBAA \u1eccGW\u1ee4 MGBOCHI \u1ee5m\u1ee5 \u1ecdk\u1ee5k\u1ecd n'\u1ee5b\u1ecdch\u1ecb 14-21 jiri \u1ee5d\u1ecb etiti. Kewap\u1ee5 nd\u1ecb na-ar\u1ecba \u1ecdr\u1ecba. Nye ha mmiri nwere electrolyte. Enwegh\u1ecb \u1ecdgw\u1ee5gw\u1ecd; gbochie site na nchekwa siri ike.",
+            "pcm": "VACCINATE chicks for Day 14-21 with intermediate strain. Separate sick ones. Give dem water with electrolytes. No cure; prevent by strict biosecurity.",
+            "sw": "VACCINATE chicks at Day 14-21 with intermediate strain. Isolate sick birds. Support with electrolytes in water. There is no cure; prevent by strict biosecurity."
+        },
+        "escalation_words": [
+            "white watery",
+            "farin ruwa",
+            "zawo mai ruwa farin",
+            "dehydration",
+            "rashin ruwa",
+            "vent pecking",
+            "tsuntsu tsuntsu",
+            "body dry"
+        ]
+    },
+    {
+        "id": "mareks",
+        "names": {
+            "en": "Marek's Disease",
+            "ha": "Cutar Marek",
+            "yo": "\u00c0r\u00f9n Marek",
+            "ig": "\u1eccr\u1ecba Marek",
+            "pcm": "Marek's Disease",
+            "sw": "Marek's Disease"
+        },
+        "severity": "CRITICAL",
+        "symptoms": {
+            "en": [
+                "paralysis of legs/wings",
+                "enlarged nerves",
+                "tumors in organs",
+                "weight loss",
+                "grey eye",
+                "breathing difficulty"
+            ],
+            "ha": [
+                "shanyewar \u0199afafu/fukafukai",
+                "girman jijiyoyi",
+                "\u0199ari a gabobin jiki",
+                "rasa nauyi",
+                "ido mai launin toka",
+                "wahalar numfashi"
+            ],
+            "yo": [
+                "r\u1ecd \u00ecs\u00e1j\u00fa/\u00ecy\u1eb9\u0301",
+                "\u00e0w\u1ecdn \u00e8y\u00e0 ara t\u00f3 gb\u00f2\u00f2r\u00f2",
+                "\u00e0r\u00fan n\u00edn\u00fa \u1eb9\u0300y\u00e0 ara",
+                "p\u00edp\u00e0d\u00e1n\u00f9 \u00ecw\u1ecd\u0300n",
+                "oj\u00fa \u00e0w\u1ecd\u0300 e\u00e9r\u00fa",
+                "m\u00edm\u00ed t\u00f3 \u1e63\u00f2ro"
+            ],
+            "ig": [
+                "mkp\u1ecdnw\u1ee5 \u1ee5kw\u1ee5/nku",
+                "akwara okwukpo buru ibu",
+                "akp\u1ee5 n'ak\u1ee5k\u1ee5 ah\u1ee5",
+                "ifelata ibu",
+                "anya isi aw\u1ecd",
+                "ike iku ume"
+            ],
+            "pcm": [
+                "paralysis of leg/wing",
+                "swollen nerves",
+                "tumors inside body",
+                "weight loss",
+                "grey eye",
+                "breathing wahala"
+            ],
+            "sw": [
+                "paralysis of legs/wings",
+                "enlarged nerves",
+                "tumors in organs",
+                "weight loss",
+                "grey eye",
+                "breathing difficulty"
+            ]
+        },
+        "advice": {
+            "en": "\ud83d\udea8 VACCINATE day-old chicks. There is NO treatment. Cull severely affected birds. Maintain strict hygiene.",
+            "ha": "\ud83d\udea8 YI RIGAKAFIN tsuntsaye a ranar farko. BABU magani. Karkashe tsuntsaye da suka kamu da tsanani. Kula da tsafta sosai.",
+            "yo": "\ud83d\udea8 \u1e62e \u00c0J\u1eb8S\u00c1RA f\u00fan \u00e0w\u1ecdn \u1ecdm\u1ecd ad\u00ec\u1eb9 n\u00ed \u1ecdj\u1ecd\u0301 k\u00ec\u00edn\u00ed. K\u00d2 S\u00cd \u00ecw\u00f2s\u00e0n. Pa \u00e0w\u1ecdn \u1eb9y\u1eb9 t\u00f3 n\u00ed \u00e0r\u00f9n l\u00edle. T\u1ecd\u0301j\u00fa \u00ecm\u1ecd\u0301t\u00f3t\u00f3.",
+            "ig": "\ud83d\udea8 GBAA \u1eccGW\u1ee4 MGBOCHI \u1ee5m\u1ee5 \u1ecdk\u1ee5k\u1ecd n'\u1ee5b\u1ecdch\u1ecb mb\u1ee5. ENWEGH\u1eca \u1ecdgw\u1ee5gw\u1ecd. Gbuo nn\u1ee5n\u1ee5 emet\u1ee5tara nke ukwuu. Dowe \u1ecdcha siri ike.",
+            "pcm": "\ud83d\udea8 VACCINATE day-old chicks. No treatment. Kill birds wey serious. Keep strict hygiene.",
+            "sw": "\ud83d\udea8 VACCINATE day-old chicks. There is NO treatment. Cull severely affected birds. Maintain strict hygiene."
+        },
+        "escalation_words": [
+            "paralysis",
+            "shanyewar",
+            "tumors",
+            "\u0199ari",
+            "enlarged nerves",
+            "grey eye",
+            "ido mai toka"
+        ]
+    },
+    {
+        "id": "fowl_pox",
+        "names": {
+            "en": "Fowl Pox",
+            "ha": "Cutar Fowl Pox",
+            "yo": "\u00c0r\u00f9n Fowl Pox",
+            "ig": "\u1eccr\u1ecba Fowl Pox",
+            "pcm": "Fowl Pox",
+            "sw": "Fowl Pox"
+        },
+        "severity": "MEDIUM",
+        "symptoms": {
+            "en": [
+                "wart-like bumps on comb/wattles",
+                "sores in mouth",
+                "reduced egg production",
+                "loss of appetite",
+                "scabs on skin"
+            ],
+            "ha": [
+                "kumburi kamar wart akan tsefe/gemu",
+                "raunuka a baki",
+                "rage yawan \u0199wai",
+                "rashin cin abinci",
+                "\u0199u\u0199umma a fata"
+            ],
+            "yo": [
+                "\u00e0p\u00e1 ol\u00f3\u00f2\u00f3r\u00f9n l\u00f3r\u00ed \u00e0w\u00f2 \u1eb9y\u1eb9",
+                "\u1ecdgb\u1eb9\u0301 n\u00edn\u00fa \u1eb9nu",
+                "d\u00edd\u00edn \u1eb9yin k\u00f9",
+                "\u00e0\u00ecf\u1eb9\u0301 o\u00fanj\u1eb9",
+                "\u00e8\u00e8po l\u00f3r\u00ed aw\u1ecd"
+            ],
+            "ig": [
+                "mkomi yiri wart n'elu mbo/agba",
+                "\u1ecdnya n'\u1ecdn\u1ee5",
+                "mbelata \u1ecbt\u1ecd akwa",
+                "enwegh\u1ecb ag\u1ee5\u1ee5",
+                "akp\u1ee5 n'akp\u1ee5kp\u1ecd"
+            ],
+            "pcm": [
+                "bumps like wart for comb",
+                "sore for mouth",
+                "egg reduce",
+                "no appetite",
+                "scabs for skin"
+            ],
+            "sw": [
+                "wart-like bumps on comb/wattles",
+                "sores in mouth",
+                "reduced egg production",
+                "loss of appetite",
+                "scabs on skin"
+            ]
+        },
+        "advice": {
+            "en": "VACCINATE with fowl pox vaccine. No specific treatment. Provide soft food and clean water. Birds usually recover in 2-3 weeks.",
+            "ha": "YI RIGAKAFI da maganin fowl pox. Babu takamaiman magani. Ba da abinci mai laushi da ruwa mai tsabta. Tsuntsaye sukan warke cikin makonni 2-3.",
+            "yo": "\u1e62e \u00c0J\u1eb8S\u00c1RA p\u1eb9\u0300l\u00fa o\u00f2g\u00f9n fowl pox. K\u00f2 s\u00ed o\u00f2g\u00f9n p\u00e0t\u00f3. F\u00fan o\u00fanj\u1eb9 r\u00edr\u1ecd\u0300 \u00e0ti omi m\u00edm\u1ecd\u0301. \u1eb8y\u1eb9 s\u00e1b\u00e0 m\u00e1a \u0144 w\u00f2 l\u00e1\u00e0\u00e1r\u00edn \u1ecd\u0300s\u1eb9\u0300 2-3.",
+            "ig": "GBAA \u1eccGW\u1ee4 MGBOCHI fowl pox. Enwegh\u1ecb \u1ecdgw\u1ee5gw\u1ecd p\u1ee5r\u1ee5 iche. Nye nri d\u1ecb nro na mmiri d\u1ecb \u1ecdcha. Nn\u1ee5n\u1ee5 na-agbake n'ime izu 2-3.",
+            "pcm": "VACCINATE with fowl pox vaccine. No special medicine. Give soft food and clean water. Birds fit recover in 2-3 weeks.",
+            "sw": "VACCINATE with fowl pox vaccine. No specific treatment. Provide soft food and clean water. Birds usually recover in 2-3 weeks."
+        },
+        "escalation_words": []
+    },
+    {
+        "id": "infectious_bronchitis",
+        "names": {
+            "en": "Infectious Bronchitis",
+            "ha": "Cutar Ciwon Mashako mai Yaduwa",
+            "yo": "\u00c0r\u00f9n \u1ecc\u0300fun \u00c0k\u00f3r\u00e0n",
+            "ig": "\u1eccr\u1ecba \u1eccr\u1ecba Mkp\u1ee5r\u1ee5ume Na-efe Efe",
+            "pcm": "Bronchitis",
+            "sw": "Infectious Bronchitis"
+        },
+        "severity": "HIGH",
+        "symptoms": {
+            "en": [
+                "coughing",
+                "sneezing",
+                "nasal discharge",
+                "watery eyes",
+                "drop in egg production",
+                "misshapen eggs",
+                "depression"
+            ],
+            "ha": [
+                "tari",
+                "atishawa",
+                "majina daga hanci",
+                "idanu masu ruwa",
+                "raguwar \u0199wai",
+                "\u0199wai marasa siffa",
+                "ba\u0199in ciki"
+            ],
+            "yo": [
+                "ik\u1ecd\u0301",
+                "s\u00eds\u00ecn",
+                "\u00ecm\u00fa \u1e63\u00ed\u1e63\u00e0n",
+                "oj\u00fa omi",
+                "\u00ecd\u00ednk\u00f9 \u1eb9yin",
+                "\u1eb9yin \u00e0\u00ecr\u00eds\u00ed",
+                "\u00ecb\u00e0n\u00faj\u1eb9\u0301"
+            ],
+            "ig": [
+                "\u1ee5kwara",
+                "uzere",
+                "imi na-agbap\u1ee5ta",
+                "anya mmiri",
+                "mbelata \u1ecbt\u1ecd akwa",
+                "akwa ezigh\u1ecb ezi",
+                "\u1ecbda mb\u00e0"
+            ],
+            "pcm": [
+                "cough",
+                "sneeze",
+                "nose dey run",
+                "watery eyes",
+                "egg reduce",
+                "eggs no shape well",
+                "depression"
+            ],
+            "sw": [
+                "coughing",
+                "sneezing",
+                "nasal discharge",
+                "watery eyes",
+                "drop in egg production",
+                "misshapen eggs",
+                "depression"
+            ]
+        },
+        "advice": {
+            "en": "VACCINATE with IB vaccine. No specific treatment. Provide warmth, clean water, and good ventilation. Antibiotics for secondary infections.",
+            "ha": "YI RIGAKAFI da maganin IB. Babu takamaiman magani. Bayar da \u0257umi, ruwa mai tsabta, da isasshiyar iska. Maganin rigakafi don kamuwa da cuta na biyu.",
+            "yo": "\u1e62e \u00c0J\u1eb8S\u00c1RA p\u1eb9\u0300l\u00fa o\u00f2g\u00f9n IB. K\u00f2 s\u00ed o\u00f2g\u00f9n p\u00e0t\u00f3. F\u00fan ni ooru, omi m\u00edm\u1ecd\u0301, \u00e0ti \u00e0t\u1eb9g\u00f9n d\u00e1rad\u00e1ra. O\u00f2g\u00f9n \u00e0r\u00f9n f\u00fan \u00e0k\u00f3r\u00e0n kej\u00ec.",
+            "ig": "GBAA \u1eccGW\u1ee4 MGBOCHI IB. Enwegh\u1ecb \u1ecdgw\u1ee5gw\u1ecd p\u1ee5r\u1ee5 iche. Nye okpom\u1ecdk\u1ee5, mmiri d\u1ecb \u1ecdcha, na ikuku zuru oke. \u1eccgw\u1ee5 nje maka \u1ecdr\u1ecba nke ab\u1ee5\u1ecd.",
+            "pcm": "VACCINATE with IB vaccine. No special treatment. Give warmth, clean water, and good breeze. Antibiotics for secondary infections.",
+            "sw": "VACCINATE with IB vaccine. No specific treatment. Provide warmth, clean water, and good ventilation. Antibiotics for secondary infections."
+        },
+        "escalation_words": [
+            "coughing",
+            "tari",
+            "sneezing",
+            "atishawa",
+            "nasal",
+            "majina",
+            "majina daga hanci",
+            "haki da majina daga hanci",
+            "haki da majina",
+            "watery eyes",
+            "drop egg"
+        ]
+    },
+    {
+        "id": "fowl_cholera",
+        "names": {
+            "en": "Fowl Cholera",
+            "ha": "Cutar Kwalara ta Kaji",
+            "yo": "\u00c0r\u00f9n K\u1ecd\u0301l\u00e9r\u00e0 Ad\u00ec\u1eb9",
+            "ig": "\u1eccr\u1ecba K\u1ecdlera \u1ecck\u1ee5k\u1ecd",
+            "pcm": "Fowl Cholera",
+            "sw": "Fowl Cholera"
+        },
+        "severity": "HIGH",
+        "symptoms": {
+            "en": [
+                "sudden death",
+                "fever",
+                "green/yellow diarrhea",
+                "swollen joints",
+                "difficulty breathing",
+                "cyanosis (blue comb)"
+            ],
+            "ha": [
+                "mutuwar kwatsam",
+                "zazzabi",
+                "zawo kore/rawaya",
+                "kumburin ga\u0253o\u0253i",
+                "wahalar numfashi",
+                "tsefe mai shu\u0257i"
+            ],
+            "yo": [
+                "ik\u00fa \u00f2jij\u00ec",
+                "\u00e0\u00ecb\u00e0",
+                "\u00ecgb\u1eb9\u0301 \u00e0w\u1ecd\u0300 ew\u00e9/y\u1eb9\u0301l\u00f2",
+                "w\u00edw\u00fa or\u00edk\u00e8\u00e9",
+                "m\u00edm\u00ed t\u00f3 \u1e63\u00f2ro",
+                "\u00e0w\u1ecd\u0300 b\u00fal\u00fa\u00f9"
+            ],
+            "ig": [
+                "\u1ecdnw\u1ee5 mberede",
+                "ah\u1ee5 \u1ecdk\u1ee5",
+                "af\u1ecd \u1ecds\u1ecbsa akw\u1ee5kw\u1ecd nd\u1ee5/odo",
+                "nkp\u1ecdr\u1ecd f\u1ee5r\u1ee5 akp\u1ee5",
+                "ike iku ume",
+                "mbo na-acha an\u1ee5n\u1ee5"
+            ],
+            "pcm": [
+                "sudden death",
+                "fever",
+                "green/yellow shit",
+                "swollen joints",
+                "breathing wahala",
+                "blue comb"
+            ],
+            "sw": [
+                "sudden death",
+                "fever",
+                "green/yellow diarrhea",
+                "swollen joints",
+                "difficulty breathing",
+                "cyanosis (blue comb)"
+            ]
+        },
+        "advice": {
+            "en": "Antibiotics (sulfonamides, tetracyclines) can treat if given early. Vaccinate in high-risk areas. Improve sanitation and biosecurity.",
+            "ha": "Maganin rigakafi (sulfonamides, tetracyclines) na iya magani idan an ba da wuri. Yi rigakafi a wurare masu ha\u0257ari. Inganta tsafta da matakan tsaro.",
+            "yo": "O\u00f2g\u00f9n \u00e0r\u00f9n (sulfonamides, tetracyclines) l\u00e8 w\u00f2 b\u00ed a b\u00e1 f\u00fan n\u00ed \u00e0k\u00f3k\u00f2. \u1e62e \u00e0j\u1eb9s\u00e1ra n\u00ed \u00e0gb\u00e8gb\u00e8 el\u00e9wu. M\u00fa \u00ecm\u1ecd\u0301t\u00f3t\u00f3 \u00e0ti \u00ec\u1e63\u1ecd\u0301ra d\u00e1ra s\u00ed i.",
+            "ig": "\u1eccgw\u1ee5 nje (sulfonamides, tetracyclines) nwere ike \u1ecbgw\u1ecd ma \u1ecd b\u1ee5r\u1ee5 na enyere n'oge. Gbaa \u1ecdgw\u1ee5 mgbochi n'ebe d\u1ecb ize nd\u1ee5. Mee ka \u1ecbd\u1ecb \u1ecdcha na nchekwa d\u1ecb mma.",
+            "pcm": "Antibiotics fit cure if you give early. Vaccinate for high-risk areas. Improve sanitation and biosecurity.",
+            "sw": "Antibiotics (sulfonamides, tetracyclines) can treat if given early. Vaccinate in high-risk areas. Improve sanitation and biosecurity."
+        },
+        "escalation_words": [
+            "sudden death",
+            "mutuwar kwatsam",
+            "blue comb",
+            "fever",
+            "zazzabi",
+            "swollen joints",
+            "kumburin ga\u0253o\u0253i"
+        ]
+    },
+    {
+        "id": "salmonellosis",
+        "names": {
+            "en": "Salmonellosis (Pullorum/Fowl Typhoid)",
+            "ha": "Cutar Salmonella (Pullorum/Typhoid)",
+            "yo": "\u00c0r\u00f9n Salmonella (Pullorum/Typhoid)",
+            "ig": "\u1eccr\u1ecba Salmonella (Pullorum/Typhoid)",
+            "pcm": "Salmonella",
+            "sw": "Salmonellosis (Pullorum/Fowl Typhoid)"
+        },
+        "severity": "HIGH",
+        "symptoms": {
+            "en": [
+                "white diarrhea (pasted vent)",
+                "depression",
+                "loss of appetite",
+                "huddling near heat",
+                "swollen hocks",
+                "sudden death in chicks"
+            ],
+            "ha": [
+                "zawo farin (ma\u0199ale a tsuntsu)",
+                "ba\u0199in ciki",
+                "rashin cin abinci",
+                "taruwa kusa da zafi",
+                "kumburin \u0199afafu",
+                "mutuwar kwatsam a cikin 'yan tsuntsaye"
+            ],
+            "yo": [
+                "\u00ecgb\u1eb9\u0301 funfun (l\u1eb9\u0300g\u1eb9\u0301 t\u00ed a r\u1eb9\u0300)",
+                "\u00ecb\u00e0n\u00faj\u1eb9\u0301",
+                "\u00e0\u00ecf\u1eb9\u0301 o\u00fanj\u1eb9",
+                "k\u00edk\u00f3ra j\u1ecd s\u1eb9\u0301gb\u1eb9\u0300\u1eb9\u0301 ooru",
+                "w\u00edw\u00fa egb\u00f2",
+                "ik\u00fa \u00f2jij\u00ec n\u00edn\u00fa \u1ecdm\u1ecd ad\u00ec\u1eb9"
+            ],
+            "ig": [
+                "ns\u1ecb \u1ecdcha (gbara n'ak\u1ee5k\u1ee5 ah\u1ee5)",
+                "\u1ecbda mb\u00e0",
+                "enwegh\u1ecb ag\u1ee5\u1ee5",
+                "\u1ecbgbak\u1ecdta n'ak\u1ee5k\u1ee5 \u1ecdk\u1ee5",
+                "nkp\u1ecdr\u1ecd \u1ee5kw\u1ee5 f\u1ee5r\u1ee5 akp\u1ee5",
+                "\u1ecdnw\u1ee5 mberede n'\u1ee5m\u1ee5 \u1ecdk\u1ee5k\u1ecd"
+            ],
+            "pcm": [
+                "white shit (paste for bottom)",
+                "depression",
+                "no appetite",
+                "dem gather near heat",
+                "swollen leg joints",
+                "sudden death for chicks"
+            ],
+            "sw": [
+                "white diarrhea (pasted vent)",
+                "depression",
+                "loss of appetite",
+                "huddling near heat",
+                "swollen hocks",
+                "sudden death in chicks"
+            ]
+        },
+        "advice": {
+            "en": "Antibiotics (e.g., amoxicillin) under vet guidance. Remove carrier birds. Strict sanitation. Vaccinate breeders.",
+            "ha": "Maganin rigakafi (misali, amoxicillin) a \u0199ar\u0199ashin kulawar likitan dabbobi. Cire tsuntsaye masu \u0257auke da cutar. Tsafta sosai. Yi rigakafin masu haihuwa.",
+            "yo": "O\u00f2g\u00f9n \u00e0r\u00f9n (b\u00edi amoxicillin) l\u00e1b\u1eb9\u0301 \u00ect\u1ecd\u0301s\u1ecd\u0301n\u00e0 d\u00f3k\u00edt\u00e0. Y\u1ecd \u00e0w\u1ecdn \u1eb9y\u1eb9 t\u00f3 \u0144 k\u00f3 \u00e0r\u00f9n. \u00ccm\u1ecd\u0301t\u00f3t\u00f3 t\u00f3 p\u00e9ye. \u1e62e \u00e0j\u1eb9s\u00e1ra f\u00fan \u00e0w\u1ecdn ad\u00ec\u1eb9.",
+            "ig": "\u1eccgw\u1ee5 nje (d\u1ecbka amoxicillin) n'okpuru nduzi dibia. Wep\u1ee5 nn\u1ee5n\u1ee5 na-ebu \u1ecdr\u1ecba. \u1ecad\u1ecb \u1ecdcha siri ike. Gbaa \u1ecdgw\u1ee5 mgbochi nd\u1ecb na-am\u1ee5 \u1ee5m\u1ee5.",
+            "pcm": "Antibiotics (like amoxicillin) with vet advice. Remove carrier birds. Strict sanitation. Vaccinate breeders.",
+            "sw": "Antibiotics (e.g., amoxicillin) under vet guidance. Remove carrier birds. Strict sanitation. Vaccinate breeders."
+        },
+        "escalation_words": [
+            "sudden death chicks",
+            "white diarrhea",
+            "zawo farin",
+            "pasted vent",
+            "mutuwar kwatsam",
+            "swollen hocks"
+        ]
+    },
+    {
+        "id": "egg_drop_syndrome",
+        "names": {
+            "en": "Egg Drop Syndrome (EDS)",
+            "ha": "Ciwon Rage \u0198wai (EDS)",
+            "yo": "\u00c0r\u00f9n \u00ccd\u00ednk\u00f9 \u1eb8yin (EDS)",
+            "ig": "\u1eccr\u1ecba Mbelata Akwa (EDS)",
+            "pcm": "Egg Drop Syndrome",
+            "sw": "Egg Drop Syndrome (EDS)"
+        },
+        "severity": "MEDIUM",
+        "symptoms": {
+            "en": [
+                "sudden drop in egg production",
+                "thin-shelled/soft eggs",
+                "loss of shell color",
+                "watery egg whites",
+                "birds look healthy otherwise"
+            ],
+            "ha": [
+                "raguwar \u0199wai kwatsam",
+                "\u0199wai masu siririn \u0199wanso/marasa \u0199arfi",
+                "rasa launin \u0199wanso",
+                "farar \u0199wai mai ruwa",
+                "tsuntsaye suna da lafiya in ba haka ba"
+            ],
+            "yo": [
+                "\u00ecd\u00ednk\u00f9 \u1eb9yin l\u00f3jij\u00ec",
+                "\u1eb9yin \u00e0\u00ecl\u00f3kun/ r\u00edr\u1ecd\u0300",
+                "\u00e0w\u1ecd\u0300 \u1eb9yin p\u00e0d\u00e1n\u00f9",
+                "\u1eb9yin ol\u00f3mi",
+                "\u00e0w\u1ecdn \u1eb9y\u1eb9 d\u00e0b\u00ed al\u00e1\u00ecs\u00e0n l\u00e1\u00ec s\u00ed"
+            ],
+            "ig": [
+                "mbelata \u1ecbt\u1ecd akwa na mberede",
+                "akwa nd\u1ecb nwere mkpo d\u1ecb g\u1ecbr\u1ecbg\u1ecbr\u1ecb/nro",
+                "ifelata \u1ee5cha mkpo",
+                "akwa mmiri mmiri",
+                "nn\u1ee5n\u1ee5 d\u1ecb ka nd\u1ecb d\u1ecb mma ma \u1ecd b\u1ee5gh\u1ecb ya"
+            ],
+            "pcm": [
+                "sudden egg drop",
+                "thin-shell eggs",
+                "shell color loss",
+                "watery egg whites",
+                "birds look healthy otherwise"
+            ],
+            "sw": [
+                "sudden drop in egg production",
+                "thin-shelled/soft eggs",
+                "loss of shell color",
+                "watery egg whites",
+                "birds look healthy otherwise"
+            ]
+        },
+        "advice": {
+            "en": "No treatment. Vaccinate pullets before laying. Biosecurity measures.",
+            "ha": "Babu magani. Yi rigakafin 'yan kaji kafin su fara yin \u0199wai. Matakan tsaro.",
+            "yo": "K\u00f2 s\u00ed \u00ecw\u00f2s\u00e0n. \u1e62e \u00e0j\u1eb9s\u00e1ra f\u00fan \u00e0w\u1ecdn ad\u00ec\u1eb9 k\u00e9ker\u00e9 \u1e63\u00e1\u00e1j\u00fa k\u00edk\u00f3 \u1eb9yin. \u00cc\u1e63\u1ecd\u0301ra.",
+            "ig": "Enwegh\u1ecb \u1ecdgw\u1ee5gw\u1ecd. Gbaa \u1ecdgw\u1ee5 mgbochi \u1ee5m\u1ee5 \u1ecdk\u1ee5k\u1ecd tupu ha am\u1ee5\u1ecd akwa. Nchekwa.",
+            "pcm": "No treatment. Vaccinate pullets before dem start lay. Biosecurity measures.",
+            "sw": "No treatment. Vaccinate pullets before laying. Biosecurity measures."
+        },
+        "escalation_words": []
+    },
+    {
+        "id": "coryza",
+        "names": {
+            "en": "Infectious Coryza",
+            "ha": "Cutar Coryza",
+            "yo": "\u00c0r\u00f9n Coryza",
+            "ig": "\u1eccr\u1ecba Coryza",
+            "pcm": "Coryza",
+            "sw": "Infectious Coryza"
+        },
+        "severity": "MEDIUM",
+        "symptoms": {
+            "en": [
+                "swollen face/eyes",
+                "nasal discharge",
+                "foul breath",
+                "drop in egg production",
+                "sticky eyelids"
+            ],
+            "ha": [
+                "kumburin fuska/idanu",
+                "majina daga hanci",
+                "warin baki",
+                "raguwar \u0199wai",
+                "idanu masu mannewa"
+            ],
+            "yo": [
+                "w\u00edw\u00fa oj\u00fa/oj\u00fa",
+                "\u00ecm\u00fa \u1e63\u00ed\u1e63\u00e0n",
+                "\u1eb9nu t\u00f3 \u0144 r\u00f9n",
+                "\u00ecd\u00ednk\u00f9 \u1eb9yin",
+                "\u00ecp\u00e9\u01f9p\u00e9j\u00fa t\u00f3 l\u1eb9\u0300 m\u1ecd\u0301ra"
+            ],
+            "ig": [
+                "ihu na anya f\u1ee5r\u1ee5 akp\u1ee5",
+                "imi na-agbap\u1ee5ta",
+                "isi \u1ecdn\u1ee5 na-esi",
+                "mbelata \u1ecbt\u1ecd akwa",
+                "nkuanya na-arapara"
+            ],
+            "pcm": [
+                "face swell",
+                "nose dey run",
+                "mouth dey smell",
+                "egg reduce",
+                "eyelids gum together"
+            ],
+            "sw": [
+                "swollen face/eyes",
+                "nasal discharge",
+                "foul breath",
+                "drop in egg production",
+                "sticky eyelids"
+            ]
+        },
+        "advice": {
+            "en": "Antibiotics (sulfadimethoxine, erythromycin) under vet guidance. Isolate sick birds. Improve ventilation.",
+            "ha": "Maganin rigakafi (sulfadimethoxine, erythromycin) a \u0199ar\u0199ashin kulawa. Ware marasa lafiya. Inganta iskar gida.",
+            "yo": "O\u00f2g\u00f9n \u00e0r\u00f9n (sulfadimethoxine, erythromycin) l\u00e1b\u1eb9\u0301 \u00ecdar\u00ed d\u00f3k\u00edt\u00e0. Ya \u00e0w\u1ecdn al\u00e1\u00ecs\u00e0n s\u1ecd\u0301t\u1ecd\u0300. M\u00fa \u00e0t\u1eb9g\u00f9n sunw\u1ecd\u0300n.",
+            "ig": "\u1eccgw\u1ee5 nje (sulfadimethoxine, erythromycin) n'okpuru nduzi. Kewap\u1ee5 nd\u1ecb \u1ecdr\u1ecba. Mee ka ikuku d\u1ecb mma.",
+            "pcm": "Antibiotics (sulfadimethoxine, erythromycin) with vet advice. Separate sick birds. Improve ventilation.",
+            "sw": "Antibiotics (sulfadimethoxine, erythromycin) under vet guidance. Isolate sick birds. Improve ventilation."
+        },
+        "escalation_words": []
+    },
+    {
+        "id": "mycoplasmosis",
+        "names": {
+            "en": "Mycoplasmosis (Chronic Respiratory Disease)",
+            "ha": "Cutar Mycoplasma (CRD)",
+            "yo": "\u00c0r\u00f9n Mycoplasma (CRD)",
+            "ig": "\u1eccr\u1ecba Mycoplasma (CRD)",
+            "pcm": "CRD (Breathing Sickness)",
+            "sw": "Mycoplasmosis (Chronic Respiratory Disease)"
+        },
+        "severity": "MEDIUM",
+        "symptoms": {
+            "en": [
+                "coughing",
+                "sneezing",
+                "nasal discharge",
+                "foamy eyes",
+                "swollen sinuses",
+                "reduced growth"
+            ],
+            "ha": [
+                "tari",
+                "atishawa",
+                "majina daga hanci",
+                "idanu masu kumfa",
+                "kumburin sinuses",
+                "raguwar girma"
+            ],
+            "yo": [
+                "ik\u1ecd\u0301",
+                "s\u00eds\u00ecn",
+                "\u00ecm\u00fa \u1e63\u00ed\u1e63\u00e0n",
+                "oj\u00fa f\u00f3f\u00f3",
+                "w\u00edw\u00fa sinuses",
+                "d\u00edd\u00edn \u00ecd\u00e0gb\u00e0s\u00f3k\u00e8 k\u00f9"
+            ],
+            "ig": [
+                "\u1ee5kwara",
+                "uzere",
+                "imi na-agbap\u1ee5ta",
+                "anya nwere \u1ee5f\u1ee5f\u1ee5",
+                "sinuses f\u1ee5r\u1ee5 akp\u1ee5",
+                "mbelata uto"
+            ],
+            "pcm": [
+                "cough",
+                "sneeze",
+                "nose run",
+                "foam for eye",
+                "face swell",
+                "growth reduce"
+            ],
+            "sw": [
+                "coughing",
+                "sneezing",
+                "nasal discharge",
+                "foamy eyes",
+                "swollen sinuses",
+                "reduced growth"
+            ]
+        },
+        "advice": {
+            "en": "Antibiotics (tylosin, doxycycline) can control. Improve air quality. Vaccination available.",
+            "ha": "Maganin rigakafi (tylosin, doxycycline) na iya sarrafawa. Inganta iskar gida. Akwai rigakafi.",
+            "yo": "O\u00f2g\u00f9n \u00e0r\u00f9n (tylosin, doxycycline) l\u00e8 \u1e63\u00e0k\u00f3so. M\u00fa \u00e0t\u1eb9g\u00f9n d\u00e1ra. \u00c0j\u1eb9s\u00e1ra w\u00e0.",
+            "ig": "\u1eccgw\u1ee5 nje (tylosin, doxycycline) nwere ike \u1ecbch\u1ecbkwa. Mee ka ikuku d\u1ecb mma. \u1eccgw\u1ee5 mgbochi d\u1ecb.",
+            "pcm": "Antibiotics fit control. Improve air. Vaccination dey.",
+            "sw": "Antibiotics (tylosin, doxycycline) can control. Improve air quality. Vaccination available."
+        },
+        "escalation_words": []
+    },
+    {
+        "id": "colibacillosis",
+        "names": {
+            "en": "Colibacillosis (E. coli infection)",
+            "ha": "Cutar Colibacillosis",
+            "yo": "\u00c0r\u00f9n Colibacillosis",
+            "ig": "\u1eccr\u1ecba Colibacillosis",
+            "pcm": "E. coli infection",
+            "sw": "Colibacillosis (E. coli infection)"
+        },
+        "severity": "HIGH",
+        "symptoms": {
+            "en": [
+                "depression",
+                "fever",
+                "swollen abdomen",
+                "diarrhea",
+                "respiratory distress",
+                "sudden death"
+            ],
+            "ha": [
+                "ba\u0199in ciki",
+                "zazzabi",
+                "kumburin ciki",
+                "zawo",
+                "wahalar numfashi",
+                "mutuwar kwatsam"
+            ],
+            "yo": [
+                "\u00ecb\u00e0n\u00faj\u1eb9\u0301",
+                "\u00e0\u00ecb\u00e0",
+                "w\u00edw\u00fa ik\u00f9n",
+                "\u00ecgb\u1eb9\u0301",
+                "m\u00edm\u00ed t\u00f3 \u1e63\u00f2ro",
+                "ik\u00fa \u00f2jij\u00ec"
+            ],
+            "ig": [
+                "\u1ecbda mb\u00e0",
+                "ah\u1ee5 \u1ecdk\u1ee5",
+                "af\u1ecd f\u1ee5r\u1ee5 akp\u1ee5",
+                "af\u1ecd \u1ecds\u1ecbsa",
+                "ike iku ume",
+                "\u1ecdnw\u1ee5 mberede"
+            ],
+            "pcm": [
+                "depression",
+                "fever",
+                "swollen belly",
+                "diarrhea",
+                "breathing wahala",
+                "sudden death"
+            ],
+            "sw": [
+                "depression",
+                "fever",
+                "swollen abdomen",
+                "diarrhea",
+                "respiratory distress",
+                "sudden death"
+            ]
+        },
+        "advice": {
+            "en": "Antibiotics under vet supervision. Improve sanitation. Provide clean water always.",
+            "ha": "Maganin rigakafi a \u0199ar\u0199ashin kulawar likitan dabbobi. Inganta tsafta. Bayar da ruwa mai tsabta koyaushe.",
+            "yo": "O\u00f2g\u00f9n \u00e0r\u00f9n l\u00e1b\u1eb9\u0301 \u00e0b\u00f3j\u00fat\u00f3 d\u00f3k\u00edt\u00e0. M\u00fa \u00ecm\u1ecd\u0301t\u00f3t\u00f3 d\u00e1ra. F\u00fan omi m\u00edm\u1ecd\u0301 n\u00edgb\u00e0 gbogbo.",
+            "ig": "\u1eccgw\u1ee5 nje n'okpuru nlek\u1ecdta dibia. Mee ka \u1ecbd\u1ecb \u1ecdcha d\u1ecb mma. Nye mmiri d\u1ecb \u1ecdcha mgbe niile.",
+            "pcm": "Antibiotics with vet guidance. Improve sanitation. Give clean water always.",
+            "sw": "Antibiotics under vet supervision. Improve sanitation. Provide clean water always."
+        },
+        "escalation_words": [
+            "sudden death",
+            "mutuwar kwatsam",
+            "swollen abdomen",
+            "kumburin ciki",
+            "respiratory distress"
+        ]
+    },
+    {
+        "id": "aspergillosis",
+        "names": {
+            "en": "Aspergillosis (Brooder Pneumonia)",
+            "ha": "Cutar Aspergillosis",
+            "yo": "\u00c0r\u00f9n Aspergillosis",
+            "ig": "\u1eccr\u1ecba Aspergillosis",
+            "pcm": "Brooder Pneumonia",
+            "sw": "Aspergillosis (Brooder Pneumonia)"
+        },
+        "severity": "MEDIUM",
+        "symptoms": {
+            "en": [
+                "gasping",
+                "rapid breathing",
+                "loss of appetite",
+                "thirst",
+                "eye discharge",
+                "nervous signs"
+            ],
+            "ha": [
+                "haki",
+                "numfashi da sauri",
+                "rashin cin abinci",
+                "\u0199ishirwa",
+                "majina daga ido",
+                "alamun jijiya"
+            ],
+            "yo": [
+                "m\u00edm\u00ed l\u00edle",
+                "m\u00edm\u00ed k\u00ed\u00e1k\u00ed\u00e1",
+                "\u00e0\u00ecf\u1eb9\u0301 o\u00fanj\u1eb9",
+                "\u00f2ngb\u1eb9",
+                "\u00ecm\u00fa oj\u00fa",
+                "\u00e0m\u00ec \u00ec\u1e63an"
+            ],
+            "ig": [
+                "iku ume",
+                "iku ume \u1ecds\u1ecd",
+                "enwegh\u1ecb ag\u1ee5\u1ee5",
+                "akp\u1ecbr\u1ecb \u1ecbkp\u1ecd nk\u1ee5",
+                "anya na-agbap\u1ee5ta",
+                "ihe \u1ecbr\u1ecbba ama akwara"
+            ],
+            "pcm": [
+                "gasping",
+                "fast breathing",
+                "no appetite",
+                "thirsty",
+                "eye discharge",
+                "nervous signs"
+            ],
+            "sw": [
+                "gasping",
+                "rapid breathing",
+                "loss of appetite",
+                "thirst",
+                "eye discharge",
+                "nervous signs"
+            ]
+        },
+        "advice": {
+            "en": "Remove moldy litter/feed. Improve ventilation. Antifungal treatment (under vet). No specific cure.",
+            "ha": "Cire kwanciya/abinci mai gurbata. Inganta iska. Maganin rigakafin fungi (a \u0199ar\u0199ashin kulawa). Babu takamaiman magani.",
+            "yo": "Y\u1ecd \u00ecb\u00f9s\u00f9n/o\u00fanj\u1eb9 t\u00f3 b\u00e0j\u1eb9\u0301. M\u00fa \u00e0t\u1eb9g\u00f9n d\u00e1ra. O\u00f2g\u00f9n antifungal (l\u00e1b\u1eb9\u0301 \u00ect\u00f3\u0323s\u1ecd\u0301n\u00e0). K\u00f2 s\u00ed \u00ecw\u00f2s\u00e0n p\u00e0t\u00f3.",
+            "ig": "Wep\u1ee5 ihe mkpofu/nri ebu. Mee ka ikuku d\u1ecb mma. \u1eccgw\u1ee5 antifungal (n'okpuru nduzi). Enwegh\u1ecb \u1ecdgw\u1ee5gw\u1ecd p\u1ee5r\u1ee5 iche.",
+            "pcm": "Remove moldy litter/food. Improve ventilation. Antifungal treatment (with vet). No special cure.",
+            "sw": "Remove moldy litter/feed. Improve ventilation. Antifungal treatment (under vet). No specific cure."
+        },
+        "escalation_words": [
+            "gasping",
+            "haki",
+            "rapid breathing",
+            "numfashi da sauri"
+        ]
+    },
+    {
+        "id": "worms",
+        "names": {
+            "en": "Internal Parasites (Worms)",
+            "ha": "Tsutsotsin Ciki",
+            "yo": "\u00c0w\u1ecdn K\u00f2k\u00f2r\u00f2 In\u00fa",
+            "ig": "Ikpuru Ime",
+            "pcm": "Worms",
+            "sw": "Internal Parasites (Worms)"
+        },
+        "severity": "MEDIUM",
+        "symptoms": {
+            "en": [
+                "weight loss",
+                "pale comb",
+                "diarrhea",
+                "worms in droppings",
+                "reduced egg production",
+                "potbelly"
+            ],
+            "ha": [
+                "rasa nauyi",
+                "kodan tsefe",
+                "zawo",
+                "tsutsotsi a cikin najasa",
+                "raguwar \u0199wai",
+                "tumbin ciki"
+            ],
+            "yo": [
+                "p\u00edp\u00e0d\u00e1n\u00f9 \u00ecw\u1ecd\u0300n",
+                "\u00e0w\u1ecd\u0300 funfun",
+                "\u00ecgb\u1eb9\u0301",
+                "k\u00f2k\u00f2r\u00f2 n\u00edn\u00fa \u00ecgb\u1eb9\u0301",
+                "d\u00edd\u00edn \u1eb9yin k\u00f9",
+                "ik\u00f9n w\u00edw\u00fa"
+            ],
+            "ig": [
+                "ifelata ibu",
+                "mbo icha",
+                "af\u1ecd \u1ecds\u1ecbsa",
+                "ikpuru n'ime ns\u1ecb",
+                "mbelata \u1ecbt\u1ecd akwa",
+                "af\u1ecd mkp\u1ecdmkp\u1ecd"
+            ],
+            "pcm": [
+                "weight loss",
+                "pale comb",
+                "diarrhea",
+                "worms inside shit",
+                "egg reduce",
+                "pot belly"
+            ],
+            "sw": [
+                "weight loss",
+                "pale comb",
+                "diarrhea",
+                "worms in droppings",
+                "reduced egg production",
+                "potbelly"
+            ]
+        },
+        "advice": {
+            "en": "Deworm with levamisole, piperazine, or albendazole every 2-3 months. Keep litter dry. Rotate dewormers.",
+            "ha": "Yi allurar tsutsotsi da levamisole, piperazine, ko albendazole kowane wata 2-3. Kiyaye kwanciya bushe. Canza magungunan tsutsotsi.",
+            "yo": "Pa k\u00f2k\u00f2r\u00f2 p\u1eb9\u0300l\u00fa levamisole, piperazine, t\u00e0b\u00ed albendazole n\u00ed gbogbo o\u1e63\u00f9 2-3. Pa ib\u00f9s\u00f9n gb\u1eb9. Y\u00ed o\u00f2g\u00f9n \u00e0p\u00f2\u00f2k\u1ecd\u0300.",
+            "ig": "Wep\u1ee5 ikpuru site na levamisole, piperazine, ma \u1ecd b\u1ee5 albendazole kwa \u1ecdnwa 2-3. Debe ihe mkpofu ak\u1ecdr\u1ecd. Gbanwee \u1ecdgw\u1ee5 ikpuru.",
+            "pcm": "Deworm with levamisole, piperazine, or albendazole every 2-3 months. Keep floor dry. Change dewormer.",
+            "sw": "Deworm with levamisole, piperazine, or albendazole every 2-3 months. Keep litter dry. Rotate dewormers."
+        },
+        "escalation_words": []
+    }
+]

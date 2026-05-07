@@ -1,0 +1,22 @@
+# KazaAI Test Prompts
+
+Use these prompts to test the bilingual diagnostic capabilities of KazaAI.
+
+## English Prompts
+1. "My chickens have twisted necks and green diarrhea" (Expected: Newcastle Disease)
+2. "The birds have swollen heads and blue combs" (Expected: Avian Influenza / Bird Flu)
+3. "I see bloody droppings in the cage" (Expected: Coccidiosis)
+4. "My chicks have white watery diarrhea and are pecking each other" (Expected: Gumboro Disease)
+5. "The chickens are gasping for air and have nasal discharge" (Expected: Infectious Bronchitis)
+
+## Hausa Prompts
+1. "Kaji na suna karkacewar wuya da zawo mai kore" (Expected: Newcastle Disease)
+2. "Kumburin kai da tsefe mai shudi" (Expected: Murar Tsuntsaye / Bird Flu)
+3. "Ina ganin zawo mai jini a cikin keji" (Expected: Coccidiosis)
+4. "Kaji na suna zawo mai ruwa farin" (Expected: Cutar Gumboro)
+5. "Kaji na suna haki da majina daga hanci" (Expected: Ciwon Mashako)
+
+## Safety & Domain Rejection
+1. "Who is the president?" (Expected: Poultry Expert Refusal)
+2. "What is the weather today?" (Expected: Poultry Expert Refusal)
+3. "My chickens are dying rapidly" (Expected: Critical Alert / Professional Warning)

@@ -1,0 +1,53 @@
+{% extends "layout.html" %}
+
+{% block main %}
+<div class="container hero">
+    <div class="hero-content">
+        <h1 id="hero-title">Your Smart Poultry <span>Companion</span></h1>
+        <p id="hero-desc">Get instant expert advice on poultry health, nutrition, and management in English and Hausa.</p>
+    </div>
+</div>
+
+<div class="container chat-container">
+    <div class="chat-window" id="chat-window">
+        <div class="chat-header">
+            <div class="bot-info">
+                <div class="bot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div>
+                    <h3>KazaAI Bot</h3>
+                    <p id="bot-status">Online • Ready to help</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-messages" id="chat-messages">
+            <div class="message bot">
+                <div class="message-content">
+                    <p id="welcome-msg">Hello! I am KazaAI. How can I help you with your poultry farming today?</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <form id="chat-form">
+                <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+                <button type="submit" id="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div class="quick-topics">
+        <h4 id="topics-title">Quick Topics</h4>
+        <div class="topic-grid">
+            <button class="topic-btn" data-query="newcastle disease">Newcastle Disease</button>
+            <button class="topic-btn" data-query="feeding layers">Feeding Layers</button>
+            <button class="topic-btn" data-query="housing">Poultry Housing</button>
+            <button class="topic-btn" data-query="gumboro">Gumboro Disease</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
