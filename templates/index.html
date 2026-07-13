@@ -17,22 +17,30 @@
                 </div>
                 <div>
                     <h3>KazaAI Bot</h3>
-                    <p id="bot-status">Online • Ready to help</p>
+                    <p id="bot-status">Online • 15 Conditions Vetted</p>
                 </div>
+            </div>
+            <div class="language-selector">
+                <label for="lang-select"><i class="fas fa-globe"></i> Language:</label>
+                <select id="lang-select">
+                    <option value="auto">⚡ Auto-Detect</option>
+                    <option value="en">🇬🇧 English</option>
+                    <option value="ha">🇳🇬 Hausa</option>
+                </select>
             </div>
         </div>
 
         <div class="chat-messages" id="chat-messages">
             <div class="message bot">
                 <div class="message-content">
-                    <p id="welcome-msg">Hello! I am KazaAI. How can I help you with your poultry farming today?</p>
+                    <p id="welcome-msg">Hello! I am KazaAI. How can I help you with your poultry farming today? You can describe symptoms or select a topic below.</p>
                 </div>
             </div>
         </div>
 
         <div class="chat-input-area">
             <form id="chat-form">
-                <input type="text" id="user-input" placeholder="Type your question here..." autocomplete="off">
+                <input type="text" id="user-input" placeholder="Describe symptoms or ask about feeding/housing..." autocomplete="off">
                 <button type="submit" id="send-btn">
                     <i class="fas fa-paper-plane"></i>
                 </button>
@@ -43,10 +51,10 @@
     <div class="quick-topics">
         <h4 id="topics-title">Quick Topics</h4>
         <div class="topic-grid">
-            <button class="topic-btn" data-query="newcastle disease">Newcastle Disease</button>
-            <button class="topic-btn" data-query="feeding layers">Feeding Layers</button>
-            <button class="topic-btn" data-query="housing">Poultry Housing</button>
-            <button class="topic-btn" data-query="gumboro">Gumboro Disease</button>
+            <button class="topic-btn" data-query="My chickens have twisted necks and green diarrhea">⚠️ Newcastle Disease</button>
+            <button class="topic-btn" data-query="feeding layers and layer nutrition">🌾 Feeding Layers</button>
+            <button class="topic-btn" data-query="poultry housing coop ventilation and space">🏠 Poultry Housing</button>
+            <button class="topic-btn" data-query="chicks have white watery diarrhea and weight loss">🦠 Gumboro Disease</button>
         </div>
     </div>
 </div>

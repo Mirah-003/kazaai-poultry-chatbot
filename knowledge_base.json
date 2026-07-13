@@ -1153,5 +1153,87 @@
             "sw": "Deworm with levamisole, piperazine, or albendazole every 2-3 months. Keep litter dry. Rotate dewormers."
         },
         "escalation_words": []
+    },
+    {
+        "id": "feeding_layers",
+        "names": {
+            "en": "Feeding & Layer Nutrition Management",
+            "ha": "Abinci da Kular Kaji Masu Kwai",
+            "yo": "Ìtọ́jú Híhọ́ Adìẹ Ẹyin",
+            "ig": "Nri na Nlekọta Ọkụkọ Akwa",
+            "pcm": "Feeding & Layer Feed Management",
+            "sw": "Feeding & Layer Nutrition Management"
+        },
+        "severity": "GREEN",
+        "symptoms": {
+            "en": [
+                "feeding layers",
+                "feeding",
+                "layer feed",
+                "calcium",
+                "egg shells",
+                "soft egg",
+                "layer nutrition",
+                "nutrition",
+                "how to feed layers"
+            ],
+            "ha": [
+                "abincin kaji",
+                "kwai da yawa",
+                "ba su abinci",
+                "calcium",
+                "ƙwanƙwason ƙwai",
+                "ƙwai mai taushi"
+            ]
+        },
+        "advice": {
+            "en": "Provide high-quality layer mash containing 16-18% protein and 3.5-4% calcium starting at 18 weeks of age. Ensure clean drinking water is accessible 24/7 (100 birds consume ~20-30 liters daily). If eggshells appear thin or soft, supplement diet with crushed oyster shells or limestone grit.",
+            "ha": "Bawa kaji abincin layer mash mai dauke da sinadarin protein 16-18% da calcium 3.5-4% daga mako na 18. Tabbatar da samun ruwan sha mai tsafta kowane lokaci (kaji 100 suna shan lita 20-30 a rana). Kara ƙwanƙwason ƙwai ko farar ƙasa idan ƙwai yana fitowa da taushi.",
+            "yo": "Fún wọn ní oúnjẹ layer mash pẹ̀lú 16-18% protein àti calcium láti ọ̀sẹ̀ 18. Rí i dájú pé omi mímọ́ wà fún wọn ni gbogbo ìgbà. Bẹrẹ pẹlu erupẹ oyin tàbí limestone bí ẹyin bá fẹ́rẹ̀pọ̀.",
+            "ig": "Nye ha nri layer mash nwere 16-18% protein na 3.5-4% calcium site n'ihi izu 18. Gbaa mbọ hụ na mmiri dị ọcha dị kwa ụbọchị (nnụnụ 100 na anụ ~20-30 lita).",
+            "pcm": "Give them better layer mash wey get 16-18% protein and calcium from week 18. Make sure clean water dey 24/7 (100 chickens dey drink 20-30 liters everyday). If egg shell soft, add oyster shells.",
+            "sw": "Provide high-quality layer mash containing 16-18% protein and 3.5-4% calcium starting at 18 weeks of age. Ensure clean drinking water is accessible 24/7."
+        },
+        "escalation_words": []
+    },
+    {
+        "id": "poultry_housing",
+        "names": {
+            "en": "Poultry Housing & Biosecurity Management",
+            "ha": "Ginin Dakin Kaji da Shan Iska",
+            "yo": "Kíkọ́ Ilé Adìẹ àti Ìfẹ́fẹ́",
+            "ig": "Ụlọ Ọkụkọ na Nchekwa Ahụike",
+            "pcm": "Chicken House & Coop Management",
+            "sw": "Poultry Housing & Biosecurity Management"
+        },
+        "severity": "GREEN",
+        "symptoms": {
+            "en": [
+                "housing",
+                "poultry housing",
+                "coop",
+                "ventilation",
+                "litter",
+                "space per bird",
+                "poultry house construction",
+                "how to build coop"
+            ],
+            "ha": [
+                "dakin kaji",
+                "ginin keji",
+                "shan iska",
+                "kashin kaji",
+                "tsaftar keji"
+            ]
+        },
+        "advice": {
+            "en": "Construct poultry houses with an East-West orientation to prevent direct sunlight from overheating the flock. Maintain excellent cross-ventilation using wire mesh side walls. Provide at least 2 sq ft per layer or 1 sq ft per broiler. Keep wood shavings bedding (litter) dry at 3-5 inches depth and turn regularly to prevent toxic ammonia buildup.",
+            "ha": "Gida ko ɗakin kaji ya kasance yana fuskantar gabas zuwa yamma don kariya daga rana ta kai tsaye. Tabbatar da shiga da fitar iska (cross-ventilation) ta hanyar amfani da raga a bangon daki. Kiyaye kwanciyar kaji (litter) a bushe sannan a dinga juya ta don hana warin ammonia da ke kawo ciwon hanci da ido.",
+            "yo": "Kọ́ ilé adìẹ kọjú sí ìlà-oòrùn àti ìwọ̀-oòrùn láti yẹra fún oòrùn tààrà. Jẹ́ kí afẹ́fẹ́ wọlé dáradára nípa lílo rọ́bà tàbí wáyà ní ògiri. Jẹ́ kí pápá tàbí èérún igi jẹ́ gbígbẹ nígbà gbogbo.",
+            "ig": "Rụọ ụlọ ọkụkọ chere ihu n'ọwụwa anyanwụ ruo ọdịda anyanwụ ka anwụ ghara ịdị ukwuu. Hụ na ikuku na-ejegharị nke ọma. Debe ala nkụ na nkụ mgbe niile ka ọ ghara isi ísì ammonia.",
+            "pcm": "Build your chicken coop make e face East-West so hot sun no go beat your birds. Put wire mesh so breeze go enter well well. Give each bird enough space (2 sq ft). Make sure wood shavings dry well and turn am everytime so ammonia odor no go choke them.",
+            "sw": "Construct poultry houses with an East-West orientation to prevent direct sunlight from overheating the flock. Maintain cross-ventilation."
+        },
+        "escalation_words": []
     }
 ]
